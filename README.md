@@ -1,2 +1,2 @@
-# machine-learning_train
+# machine-learning
 Практические работы по машинному обучению | НИЯУ МИФИ
